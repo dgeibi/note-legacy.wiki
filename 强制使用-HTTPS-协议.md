@@ -29,3 +29,5 @@ _includes/head.html
  <link rel="shortcut icon" type="image/png" href="/favicon.png">
 </head>
 ```
+
+[GitHub Pages Now (Sorta) Supports HTTPS, So Use It](https://konklone.com/post/github-pages-now-supports-https-so-use-it)
