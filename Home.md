@@ -1,1 +1,1 @@
-Welcome to the dgeibi.github.io wiki!
+This wiki might help you optimize your Jekyll blog.
