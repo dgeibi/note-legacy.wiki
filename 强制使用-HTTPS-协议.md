@@ -1,6 +1,8 @@
 _config.yml
 
+```yaml
 url: "https://dgeibi.github.io"
+```
 
 
 _includes/head.html
@@ -20,7 +22,7 @@ _includes/head.html
  {% endif %}
 
 
-
+...
 
 
  <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
