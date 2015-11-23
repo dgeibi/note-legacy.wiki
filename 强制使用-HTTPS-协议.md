@@ -2,6 +2,7 @@ _config.yml
 
 ```yaml
 url: "https://dgeibi.github.io"
+enforce_ssl: dgeibi.github.io
 ```
 
 
